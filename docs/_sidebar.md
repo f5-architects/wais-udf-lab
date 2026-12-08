@@ -26,12 +26,9 @@
     - [5.2 — Configure a categorization test](/module5/configure-categorization.md)
     - [5.3 — Verify the resulting activity](/module5/verify-categorization.md)
     - [5.4 — Custom classifiers: protect business context *(optional)*](/module5/custom-classifiers.md)
-
-<!-- Module 6 hidden: requires Claude API key on Windows VM — not yet provisioned in lab blueprint
-  - [Module 6 — MCP Governance with GitHub](/module6/README.md)
-    - [6.1 — Connect Claude Code to the GitHub MCP server](/module6/mcp-setup.md)
-    - [6.2 — Configure MCP tool governance and verify enforcement](/module6/mcp-policy.md)
--->
+  - [Module 6 — MCP Governance with Azure](/module6/README.md)
+    - [6.1 — Connect Claude Code to the Azure MCP server](/module6/mcp-setup-azure.md)
+    - [6.2 — Configure MCP tool governance in WAIS and verify enforcement](/module6/mcp-policy-azure.md)
 
 - **Class 2 — SE Demo Playbook**
   - [Demo playbook](/demo.md)
@@ -42,7 +39,6 @@
   - [Cleanup and lifecycle](/appendix/cleanup.md)
   - [References](/appendix/references.md)
   - [Validation checklist](/appendix/validation.md)
-  - [Future — MCP Governance *(owner: Matthieu)*](/appendix/mcp-future.md)
 
 - **Lab Guide Info**
   - [Changelog & Update](/lab-info.md)

@@ -2,12 +2,12 @@
 
 **Goal:** Block a specific tool and confirm the block fires.
 
-**Customer problem:** "We want to control with tool is used with my Azure subscription."
+**Customer problem:** "We want to control which tools are used with my Azure subscription."
 
 **Prerequisites:**
 
 - Completed [Exercise 6.1](/module6/mcp-setup-azure.md) — Claude Code is connected to the
-  GitHub MCP server and you have confirmed at least one tool call succeeds.
+  Azure MCP server and you have confirmed at least one tool call succeeds.
 - Signed in to the WAIS admin console.
 
 ---
@@ -73,7 +73,7 @@ Before configuring anything, understand how the enforcement model works:
 
    1. Claude asked the list of tools (including all tools from the MCP Server)
    2. Claude sent a message to his LLM with this list of tools + your prompt
-   3. WAIS intercepted this prompt (witht he tool list) and ``DELETED`` the 3 Tools not allowed
+   3. WAIS intercepted this prompt (with the tool list) and ``DELETED`` the 3 tools not allowed
    4. The LLM received a prompt and a list of tools without the 3 not allowed
    5. Claude shift to a workaround with AZ CLI
 
@@ -84,10 +84,9 @@ Before configuring anything, understand how the enforcement model works:
 ## Reset / cleanup (required)
 
 1. Navigate to **Workforce Security → Default Policy → MCP Tools** tab.
-2. Remove all tools from the **Allow list** that you added in Step 3.
-3. Remove all tools from the **Block list** that you added in Step 6 (if completed).
-4. Return the **catch-all action** to its original value (recorded in Step 2).
-5. Click **Save**.
+2. Remove the three tools you added to the **Blocked MCP Tools** list in Step 1:
+   `Unassigned arm`, `Unassigned group_list`, `Unassigned group_resource_list`.
+3. Click **Save**.
 
 ---
 

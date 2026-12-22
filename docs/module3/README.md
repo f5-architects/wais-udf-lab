@@ -126,7 +126,7 @@ violations.
    Primary contact:
      Jordan Rivera
      jordan.rivera@example.com
-     +1-406-555-0147
+     206-272-6500
 
    Campaign brief: "Horizon Threads" global launch
 
